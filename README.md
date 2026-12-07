@@ -11,3 +11,7 @@ Puoi trovare il link all’APK anche nella cartella dell’applicazione. Se l’
 ## Pubblicare una versione
 
 Crea una release con un tag nel formato `nome-app-v1.2.3` e allega l’APK firmato. Aggiorna i link nella cartella dell’applicazione dopo aver caricato il file.
+
+## Conservazione delle release
+
+Per ogni applicazione, mantieni disponibili solo le **due release pubblicate più recenti**. Dopo aver pubblicato una nuova versione, elimina le release precedenti e i relativi allegati per liberare spazio. Conserva i tag Git.
