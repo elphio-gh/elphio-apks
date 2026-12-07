@@ -1,6 +1,13 @@
-# APK di Elphio
+# Release APK per Android
 
-- [Ruota di ADA](ruota-di-ada/) — segnapunti per il gruppo di improvvisazione ADA.
-- [Affari tuoi](affari-tuoi/) — il gioco di Nonna Ada.
+Repository pubblico per distribuire pacchetti APK e fornire aggiornamenti alle applicazioni Android. I sorgenti sono gestiti nei repository dei singoli progetti.
 
-Ogni pagina contiene l’APK Android e le note di rilascio. Se hai già l’app, usa **☰ → Aggiornamenti → Controlla ora**.
+## Scaricare e aggiornare
+
+Apri la sezione **Releases**, cerca la release dell’applicazione che ti interessa e scarica il file `.apk` dagli allegati. Le note di rilascio descrivono le modifiche della versione. [Vai alle release](https://github.com/elphio-gh/elphio-apks/releases)
+
+Puoi trovare il link all’APK anche nella cartella dell’applicazione. Se l’app supporta il controllo degli aggiornamenti, puoi cercare nuove versioni anche dal suo menu.
+
+## Pubblicare una versione
+
+Crea una release con un tag nel formato `nome-app-v1.2.3` e allega l’APK firmato. Aggiorna i link nella cartella dell’applicazione dopo aver caricato il file.
