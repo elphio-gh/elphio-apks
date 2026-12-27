@@ -1,3 +1,3 @@
 # Ruota di ADA
 
-[Scarica l’APK 1.6.7](https://github.com/elphio-gh/elphio-apks/releases/download/ruota-di-ada-v1.6.7/Ruota-di-ADA.apk) · [Note di rilascio](https://github.com/elphio-gh/elphio-apks/releases/tag/ruota-di-ada-v1.6.7)
+[Scarica l’APK 2.0.0](https://github.com/elphio-gh/elphio-apks/releases/download/ruota-di-ada-v2.0.0/Ruota-di-ADA.apk) · [Note di rilascio](https://github.com/elphio-gh/elphio-apks/releases/tag/ruota-di-ada-v2.0.0)
